@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "1.0.0",
+  "updated": "2026-12-06",
+  "source": "https://www.gulfadstudio.com/guides/gcc-short-form-video-ad-benchmarks-2026-2027",
+  "markets": [
+    {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "nameAr": "المملكة العربية السعودية",
+      "callingCode": "966",
+      "nationalNumberLengths": [9],
+      "nationalNumberPattern": "^[15]\\d{8}$",
+      "currency": "SAR",
+      "timeZone": "Asia/Riyadh",
+      "weekendDays": ["Friday", "Saturday"],
+      "dialect": "Saudi",
+      "dataReportalDigital2026": {
+        "snapchatAdReachMillions": 25.3,
+        "instagramAdReachMillions": 18.2
+      },
+      "civicDates": [
+        { "name": "Saudi Founding Day", "date": "02-22", "commercialNote": "Heritage tone; never show national flag, Shahada or emblem in commercial ads." },
+        { "name": "Saudi Flag Day", "date": "03-11", "commercialNote": "Greeting/pride tone, not a hard sale; never display flag in ads." },
+        { "name": "Saudi National Day", "date": "09-23", "commercialNote": "Green & white palette; avoid flag/emblem in commercial ads." }
+      ]
+    },
+    {
+      "code": "AE",
+      "name": "United Arab Emirates",
+      "nameAr": "الإمارات العربية المتحدة",
+      "callingCode": "971",
+      "nationalNumberLengths": [9, 8],
+      "nationalNumberPattern": "^(?:5\\d{8}|[234679]\\d{7})$",
+      "currency": "AED",
+      "timeZone": "Asia/Dubai",
+      "weekendDays": ["Saturday", "Sunday"],
+      "dialect": "Emirati",
+      "dataReportalDigital2026": {
+        "snapchatAdReachMillions": 5.13,
+        "instagramAdReachMillions": 8.05
+      },
+      "civicDates": [
+        { "name": "Emirati Women's Day", "date": "08-28" },
+        { "name": "UAE Flag Day", "date": "11-03", "commercialNote": "Moment of pride, not a discount sale." },
+        { "name": "UAE Commemoration Day", "date": "11-30", "commercialNote": "Remembrance day: no sales, discounts or celebratory offers." },
+        { "name": "Eid Al Etihad (UAE National Day)", "date": "12-02" }
+      ]
+    },
+    {
+      "code": "QA",
+      "name": "Qatar",
+      "nameAr": "قطر",
+      "callingCode": "974",
+      "nationalNumberLengths": [8],
+      "nationalNumberPattern": "^[3-7]\\d{7}$",
+      "currency": "QAR",
+      "timeZone": "Asia/Qatar",
+      "weekendDays": ["Friday", "Saturday"],
+      "dialect": "Qatari",
+      "dataReportalDigital2026": {
+        "snapchatAdReachMillions": 1.24,
+        "instagramAdReachMillions": 1.7
+      },
+      "civicDates": [
+        { "name": "Qatar National Sport Day", "rule": "second-tuesday-february" },
+        { "name": "Qatar National Day", "date": "12-18" }
+      ]
+    },
+    {
+      "code": "KW",
+      "name": "Kuwait",
+      "nameAr": "الكويت",
+      "callingCode": "965",
+      "nationalNumberLengths": [8],
+      "nationalNumberPattern": "^[124569]\\d{7}$",
+      "currency": "KWD",
+      "timeZone": "Asia/Kuwait",
+      "weekendDays": ["Friday", "Saturday"],
+      "dialect": "Kuwaiti",
+      "dataReportalDigital2026": {
+        "snapchatAdReachMillions": 2.43,
+        "instagramAdReachMillions": 3.0
+      },
+      "civicDates": [
+        { "name": "Kuwait National Day & Liberation Day", "date": "02-25", "endDate": "02-26" }
+      ]
+    },
+    {
+      "code": "BH",
+      "name": "Bahrain",
+      "nameAr": "البحرين",
+      "callingCode": "973",
+      "nationalNumberLengths": [8],
+      "nationalNumberPattern": "^[1367]\\d{7}$",
+      "currency": "BHD",
+      "timeZone": "Asia/Bahrain",
+      "weekendDays": ["Friday", "Saturday"],
+      "dialect": "Bahraini",
+      "dataReportalDigital2026": {
+        "snapchatAdReachMillions": 1.1,
+        "instagramAdReachMillions": 1.1
+      },
+      "civicDates": [
+        { "name": "Bahraini Women's Day", "date": "12-01" },
+        { "name": "Bahrain National Day & Accession Day", "date": "12-16", "endDate": "12-17" }
+      ]
+    },
+    {
+      "code": "OM",
+      "name": "Oman",
+      "nameAr": "عُمان",
+      "callingCode": "968",
+      "nationalNumberLengths": [8],
+      "nationalNumberPattern": "^[279]\\d{7}$",
+      "currency": "OMR",
+      "timeZone": "Asia/Muscat",
+      "weekendDays": ["Friday", "Saturday"],
+      "dialect": "Omani",
+      "dataReportalDigital2026": {
+        "snapchatAdReachMillions": 2.35,
+        "instagramAdReachMillions": 2.8
+      },
+      "civicDates": [
+        { "name": "Omani Women's Day", "date": "10-17" },
+        { "name": "Oman National Day", "date": "11-20", "endDate": "11-21", "commercialNote": "Moved from Nov 18 to Nov 20-21 under Royal Decree 15/2025." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "schemaVersion": "1.0.0",
+  "year": 2027,
+  "updated": "2026-12-06",
+  "source": "https://www.gulfadstudio.com/guides/ramadan-ads-gcc-2027",
+  "hijriDisclaimer": "Islamic (Hijri) dates are subject to official moon sighting in each GCC country.",
+  "events": [
+    {
+      "id": "ramadan-2027",
+      "name": "Ramadan 1448 AH",
+      "markets": ["SA", "AE", "QA", "KW", "BH", "OM"],
+      "projectedStart": "2027-02-07",
+      "projectedEnd": "2027-03-08",
+      "commercialGuidance": "Prime-time video views shift to 22:00-02:00 local time after Taraweeh; prepare gifting, iftar/suhoor and Eid pre-order waves 2-3 weeks early."
+    },
+    {
+      "id": "qatar-national-sport-day-2027",
+      "name": "Qatar National Sport Day",
+      "markets": ["QA"],
+      "date": "2027-02-09",
+      "commercialGuidance": "Second Tuesday of February; active/community tone, not hard-discount sales."
+    },
+    {
+      "id": "saudi-founding-day-2027",
+      "name": "Saudi Founding Day",
+      "markets": ["SA"],
+      "date": "2027-02-22",
+      "commercialGuidance": "Overlaps Ramadan 2027; heritage & Diriyah aesthetic, never depict Saudi flag or emblem in commercial ads."
+    },
+    {
+      "id": "kuwait-national-liberation-2027",
+      "name": "Kuwait National Day & Liberation Day",
+      "markets": ["KW"],
+      "date": "2027-02-25",
+      "endDate": "2027-02-26",
+      "commercialGuidance": "Overlaps Ramadan 2027; coordinate Hala February promos with evening Ramadan cadence."
+    },
+    {
+      "id": "eid-al-fitr-2027",
+      "name": "Eid Al-Fitr 1448 AH",
+      "markets": ["SA", "AE", "QA", "KW", "BH", "OM"],
+      "projectedStart": "2027-03-09",
+      "commercialGuidance": "Launch Eid fashion, gifting, sweets and clinic/salon booking reels during the last 10 nights of Ramadan."
+    },
+    {
+      "id": "saudi-flag-day-2027",
+      "name": "Saudi Flag Day",
+      "markets": ["SA"],
+      "date": "2027-03-11",
+      "commercialGuidance": "Greeting/pride tone only; never show the flag or Shahada in commercial creative."
+    },
+    {
+      "id": "emirati-womens-day-2027",
+      "name": "Emirati Women's Day",
+      "markets": ["AE"],
+      "date": "2027-08-28"
+    },
+    {
+      "id": "saudi-national-day-2027",
+      "name": "Saudi National Day",
+      "markets": ["SA"],
+      "date": "2027-09-23",
+      "commercialGuidance": "Major retail/F&B offer window; use green-and-white tones without commercial use of the national flag or emblem."
+    },
+    {
+      "id": "omani-womens-day-2027",
+      "name": "Omani Women's Day",
+      "markets": ["OM"],
+      "date": "2027-10-17"
+    },
+    {
+      "id": "uae-flag-day-2027",
+      "name": "UAE Flag Day",
+      "markets": ["AE"],
+      "date": "2027-11-03",
+      "commercialGuidance": "Respectful pride moment, not a sale."
+    },
+    {
+      "id": "oman-national-day-2027",
+      "name": "Oman National Day",
+      "markets": ["OM"],
+      "date": "2027-11-20",
+      "endDate": "2027-11-21",
+      "commercialGuidance": "Observed 20-21 November per Royal Decree 15/2025."
+    },
+    {
+      "id": "white-friday-2027",
+      "name": "White Friday / Yellow Friday (GCC)",
+      "markets": ["SA", "AE", "QA", "KW", "BH", "OM"],
+      "date": "2027-11-26"
+    },
+    {
+      "id": "uae-commemoration-day-2027",
+      "name": "UAE Commemoration Day",
+      "markets": ["AE"],
+      "date": "2027-11-30",
+      "commercialGuidance": "Solemn remembrance day: pause sales, discounts and celebratory ads in the UAE."
+    },
+    {
+      "id": "bahraini-womens-day-2027",
+      "name": "Bahraini Women's Day",
+      "markets": ["BH"],
+      "date": "2027-12-01"
+    },
+    {
+      "id": "uae-eid-al-etihad-2027",
+      "name": "Eid Al Etihad (UAE National Day)",
+      "markets": ["AE"],
+      "date": "2027-12-02"
+    },
+    {
+      "id": "bahrain-national-day-2027",
+      "name": "Bahrain National Day & Accession Day",
+      "markets": ["BH"],
+      "date": "2027-12-16",
+      "endDate": "2027-12-17"
+    },
+    {
+      "id": "qatar-national-day-2027",
+      "name": "Qatar National Day",
+      "markets": ["QA"],
+      "date": "2027-12-18"
+    }
+  ]
+}

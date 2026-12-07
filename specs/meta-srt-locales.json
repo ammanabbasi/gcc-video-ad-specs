@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "1.0.0",
+  "updated": "2026-12-06",
+  "source": "https://www.gulfadstudio.com/guides/snapchat-click-to-whatsapp-video-ads-gcc",
+  "metaAdsSrtNamingRule": {
+    "pattern": "<filename>.<language>_<COUNTRY>.srt",
+    "encoding": "UTF-8",
+    "note": "Language code must be lowercase ISO 639-1 and country code must be uppercase ISO 3166-1 alpha-2, or Meta Ads Manager rejects the uploaded subtitle file.",
+    "gccRecommendedFilenames": [
+      { "locale": "ar_SA", "example": "campaign.ar_SA.srt", "use": "Arabic (Saudi Arabia / GCC default)" },
+      { "locale": "ar_AE", "example": "campaign.ar_AE.srt", "use": "Arabic (UAE)" },
+      { "locale": "ar_QA", "example": "campaign.ar_QA.srt", "use": "Arabic (Qatar)" },
+      { "locale": "ar_KW", "example": "campaign.ar_KW.srt", "use": "Arabic (Kuwait)" },
+      { "locale": "ar_BH", "example": "campaign.ar_BH.srt", "use": "Arabic (Bahrain)" },
+      { "locale": "ar_OM", "example": "campaign.ar_OM.srt", "use": "Arabic (Oman)" },
+      { "locale": "en_US", "example": "campaign.en_US.srt", "use": "English (International / GCC bilingual)" }
+    ]
+  }
+}

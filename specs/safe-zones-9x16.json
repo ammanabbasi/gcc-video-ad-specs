@@ -1,0 +1,64 @@
+{
+  "schemaVersion": "1.0.0",
+  "updated": "2026-12-06",
+  "source": "https://www.gulfadstudio.com/tools/safe-zone-checker",
+  "canvas": {
+    "aspectRatio": "9:16",
+    "widthPx": 1080,
+    "heightPx": 1920
+  },
+  "placements": {
+    "universal_gcc_3_app": {
+      "label": "Universal 3-App GCC Safe Box (TikTok + Instagram Reels + Snapchat)",
+      "topPx": 250,
+      "topPct": 13,
+      "bottomPx": 500,
+      "bottomPct": 26,
+      "rightPx": 173,
+      "rightPct": 16,
+      "leftPx": 65,
+      "leftPct": 6,
+      "safeBox": { "widthPx": 842, "heightPx": 1170 },
+      "rtlArabicNote": "Arabic lines start on the right edge; preserve >= 173 px (16%) right margin so TikTok and Reels engagement icons never cover opening words."
+    },
+    "tiktok_in_feed": {
+      "label": "TikTok In-Feed Ads",
+      "topPx": 211,
+      "topPct": 11,
+      "bottomPx": 500,
+      "bottomPct": 26,
+      "rightPx": 162,
+      "rightPct": 15,
+      "leftPx": 65,
+      "leftPct": 6,
+      "safeBox": { "widthPx": 853, "heightPx": 1209 },
+      "copyLimits": { "adTextRecommendedMaxChars": 100 }
+    },
+    "instagram_reels": {
+      "label": "Instagram Reels / Meta Ads",
+      "topPx": 250,
+      "topPct": 13,
+      "bottomPx": 422,
+      "bottomPct": 22,
+      "rightPx": 173,
+      "rightPct": 16,
+      "leftPx": 65,
+      "leftPct": 6,
+      "safeBox": { "widthPx": 842, "heightPx": 1248 },
+      "copyLimits": { "primaryTextAboveFoldChars": 125, "headlineMaxChars": 40 }
+    },
+    "snapchat_top_snap": {
+      "label": "Snapchat Ads (Top Snap)",
+      "topPx": 192,
+      "topPct": 10,
+      "bottomPx": 365,
+      "bottomPct": 19,
+      "rightPx": 54,
+      "rightPct": 5,
+      "leftPx": 54,
+      "leftPct": 5,
+      "safeBox": { "widthPx": 972, "heightPx": 1363 },
+      "copyLimits": { "brandNameMaxChars": 25, "headlineMaxChars": 34 }
+    }
+  }
+}
