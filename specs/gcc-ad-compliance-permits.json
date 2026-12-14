@@ -1,0 +1,70 @@
+{
+  "schemaVersion": "1.1.0",
+  "updated": "2026-12-13",
+  "source": "https://www.gulfadstudio.com/tools/gcc-ad-compliance-checker",
+  "disclaimer": "Informational pre-flight checklist for creative preparation only; does not constitute legal advice or official regulatory approval. Always confirm current rules with the relevant national authority.",
+  "countries": [
+    {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "standardVatPct": 15,
+      "authorities": {
+        "ecommerceDiscounts": "Ministry of Commerce (MoC) seasonal & promotional discount license",
+        "paidCreators": "General Authority of Media Regulation (GAMR) Mawthooq license & #إعلان / #Ad disclosure",
+        "clinicsHealth": "Ministry of Health (MOH) & Saudi Food and Drug Authority (SFDA) advertising approval",
+        "realEstate": "Real Estate General Authority (REGA) Fal brokerage license & ad permit number",
+        "nationalSymbols": "Never display the Saudi national flag, Shahada, or royal emblem in commercial sales promotions"
+      }
+    },
+    {
+      "code": "AE",
+      "name": "United Arab Emirates",
+      "standardVatPct": 5,
+      "authorities": {
+        "ecommerceDiscounts": "Emirate-level Economic Department (e.g. Dubai DET) promotional permit",
+        "paidCreators": "UAE Media Council Advertiser Permit & clear #Ad / #إعلان sponsorship disclosure",
+        "clinicsHealth": "DHA (Dubai), DoH (Abu Dhabi), or MOHAP medical & cosmetic advertising approval",
+        "realEstate": "Dubai Land Department (DLD) RERA Trakheesi permit & Madmoun QR code (or relevant emirate authority)"
+      }
+    },
+    {
+      "code": "QA",
+      "name": "Qatar",
+      "standardVatPct": 0,
+      "authorities": {
+        "ecommerceDiscounts": "Ministry of Commerce and Industry (MOCI) promotional & discount campaign license",
+        "clinicsHealth": "Ministry of Public Health (MoPH) healthcare advertising guidelines",
+        "realEstate": "Real Estate Regulatory Authority (Aqarat) licensing & clear offer disclosures"
+      }
+    },
+    {
+      "code": "KW",
+      "name": "Kuwait",
+      "standardVatPct": 0,
+      "authorities": {
+        "ecommerceDiscounts": "Ministry of Commerce and Industry (MOCI) commercial promotion permit",
+        "clinicsHealth": "Ministry of Health (MoH) medical & cosmetic claim restrictions"
+      }
+    },
+    {
+      "code": "BH",
+      "name": "Bahrain",
+      "standardVatPct": 10,
+      "vatNote": "Standard VAT rate raised to 10% under Bahrain National Bureau for Revenue (NBR) effective 2022.",
+      "authorities": {
+        "ecommerceDiscounts": "Ministry of Industry and Commerce (MOIC) promotional campaign permit",
+        "clinicsHealth": "National Health Regulatory Authority (NHRA) medical advertising approval",
+        "realEstate": "Real Estate Regulatory Authority (RERA Bahrain) brokerage & off-plan ad license"
+      }
+    },
+    {
+      "code": "OM",
+      "name": "Oman",
+      "standardVatPct": 5,
+      "authorities": {
+        "ecommerceDiscounts": "Ministry of Commerce, Industry and Investment Promotion (MOCIIP) & Consumer Protection Authority (CPA)",
+        "clinicsHealth": "Ministry of Health (MoH) private health establishment advertising rules"
+      }
+    }
+  ]
+}

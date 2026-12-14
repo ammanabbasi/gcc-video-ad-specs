@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.1.0",
+  "updated": "2026-12-13",
+  "source": "https://www.gulfadstudio.com/tools/arabic-srt-subtitle-fixer",
+  "costTool": "https://www.gulfadstudio.com/tools/gcc-ad-roas-calculator",
+  "adCopyCharacterLimits": {
+    "metaPrimaryTextRecommendedMax": 125,
+    "tiktokCaptionRecommendedMax": 100,
+    "snapchatBrandNameMax": 25,
+    "snapchatHeadlineMax": 34
+  },
+  "voiceoverPacingWords": {
+    "spot15s": { "minWords": 28, "maxWords": 42, "recommendedSeconds": 15 },
+    "spot30s": { "minWords": 55, "maxWords": 80, "recommendedSeconds": 30 }
+  },
+  "officialDailySpendMinimumsUsd": {
+    "snapchatCampaignDailyMinUsd": 5,
+    "tiktokAdGroupDailyMinUsd": 20
+  },
+  "gccStandardVatPct": {
+    "SA": 15,
+    "AE": 5,
+    "QA": 0,
+    "KW": 0,
+    "BH": 10,
+    "OM": 5
+  },
+  "captionWrapRule9x16": {
+    "maxLines": 2,
+    "targetMaxCharsPerLine": 42,
+    "recommendedEncoding": "UTF-8 (with optional BOM for Premiere Pro / legacy NLEs)"
+  }
+}
