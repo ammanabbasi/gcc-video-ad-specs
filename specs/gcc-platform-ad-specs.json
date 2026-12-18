@@ -1,14 +1,15 @@
 {
-  "schemaVersion": "1.1.0",
-  "updated": "2026-12-13",
+  "schemaVersion": "2.0.0",
+  "updated": "2026-12-17",
   "source": "https://www.gulfadstudio.com/tools/arabic-srt-subtitle-fixer",
   "costTool": "https://www.gulfadstudio.com/tools/gcc-ad-roas-calculator",
   "adCopyCharacterLimits": {
-    "metaPrimaryTextRecommendedMax": 125,
+    "metaReelsPrimaryTextRecommendedChars": 44,
     "tiktokCaptionRecommendedMax": 100,
-    "snapchatBrandNameMax": 25,
+    "snapchatBrandNameMax": 32,
     "snapchatHeadlineMax": 34
   },
+  "adCopyCharacterLimitsNote": "Meta's Instagram Reels ad specs recommend 44 characters of primary text and list no headline (its Facebook Feed video specs recommend 50-150 characters and a 27-character headline). TikTok's ad preview page gives 100 English characters as the maximum for ad text and recommends 4-60. Snapchat's Single Image or Video (Top Snap) specs allow a brand name of up to 32 characters and a headline of up to 34.",
   "voiceoverPacingWords": {
     "spot15s": { "minWords": 28, "maxWords": 42, "recommendedSeconds": 15 },
     "spot30s": { "minWords": 55, "maxWords": 80, "recommendedSeconds": 30 }
@@ -17,6 +18,7 @@
     "snapchatCampaignDailyMinUsd": 5,
     "tiktokAdGroupDailyMinUsd": 20
   },
+  "officialDailySpendMinimumsNote": "Snapchat: a daily budget can start at USD 5 (https://businesshelp.snapchat.com/s/article/cost?language=en_US). TikTok: an ad group budget must exceed USD 20 a day, and a campaign budget must exceed USD 50 (https://ads.tiktok.com/resources/help/article/budget).",
   "gccStandardVatPct": {
     "SA": 15,
     "AE": 5,

@@ -65,10 +65,16 @@ export function countSpokenWords(text: string): number {
   return stripped.split(/\s+/).filter(Boolean).length;
 }
 
+/**
+ * Caption codes for Meta `.srt` filenames. Meta lists Arabic only as `ar_AR`
+ * (no per-country Arabic codes such as `ar_SA`) and US English as `en_US`.
+ */
+export type MetaCaptionLocale = "ar_AR" | "en_US";
+
 /** Returns Meta Ads Manager's required locale-suffixed `.srt` filename. */
 export function metaSubtitleFilename(
   baseName: string,
-  locale: "ar_SA" | "en_US" | "ar_AE" | "ar_QA",
+  locale: MetaCaptionLocale,
 ): string {
   const slug =
     baseName

@@ -1,19 +1,19 @@
 {
-  "schemaVersion": "1.0.0",
-  "updated": "2026-12-06",
+  "schemaVersion": "2.0.0",
+  "updated": "2026-12-17",
   "source": "https://www.gulfadstudio.com/guides/snapchat-click-to-whatsapp-video-ads-gcc",
+  "officialSources": [
+    "https://www.facebook.com/business/help/1675722002698686",
+    "https://www.facebook.com/help/1528795707381162"
+  ],
   "metaAdsSrtNamingRule": {
     "pattern": "<filename>.<language>_<COUNTRY>.srt",
     "encoding": "UTF-8",
-    "note": "Language code must be lowercase ISO 639-1 and country code must be uppercase ISO 3166-1 alpha-2, or Meta Ads Manager rejects the uploaded subtitle file.",
+    "encodingNote": "Our advice, so Arabic text displays correctly; Meta's caption pages do not name an encoding.",
+    "note": "Codes are case-sensitive (language in lower case, country in upper case), and the pair must be one on Meta's list of supported caption languages, or the captions won't upload. Meta lists Arabic only as ar_AR, so per-country Arabic codes such as ar_SA, ar_AE or ar_QA are not on the list. US English is en_US.",
     "gccRecommendedFilenames": [
-      { "locale": "ar_SA", "example": "campaign.ar_SA.srt", "use": "Arabic (Saudi Arabia / GCC default)" },
-      { "locale": "ar_AE", "example": "campaign.ar_AE.srt", "use": "Arabic (UAE)" },
-      { "locale": "ar_QA", "example": "campaign.ar_QA.srt", "use": "Arabic (Qatar)" },
-      { "locale": "ar_KW", "example": "campaign.ar_KW.srt", "use": "Arabic (Kuwait)" },
-      { "locale": "ar_BH", "example": "campaign.ar_BH.srt", "use": "Arabic (Bahrain)" },
-      { "locale": "ar_OM", "example": "campaign.ar_OM.srt", "use": "Arabic (Oman)" },
-      { "locale": "en_US", "example": "campaign.en_US.srt", "use": "English (International / GCC bilingual)" }
+      { "locale": "ar_AR", "example": "campaign.ar_AR.srt", "use": "Arabic, for every GCC country (the only Arabic code on Meta's list)" },
+      { "locale": "en_US", "example": "campaign.en_US.srt", "use": "English (US); Meta's list also has en_GB (UK) and en_IN (India)" }
     ]
   }
 }

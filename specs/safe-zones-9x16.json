@@ -1,7 +1,9 @@
 {
-  "schemaVersion": "1.0.0",
-  "updated": "2026-12-06",
+  "schemaVersion": "2.0.0",
+  "updated": "2026-12-17",
   "source": "https://www.gulfadstudio.com/tools/safe-zone-checker",
+  "note": "Instagram Reels bands follow Meta's published Reels ad specs. The TikTok, Snapchat and 3-app bands are Gulf Ad Studio's working estimates, not official platform specs: before launch, check TikTok's downloadable safe-zone templates (including Arabic right-to-left versions) and the Safe Zone toggle in Snapchat Ads Manager.",
+  "checkerNote": "The Safe Zone Checker at the source URL still draws our earlier Reels estimate (250 px top, 422 px bottom, 173 px right); the instagram_reels bands below follow Meta's figures.",
   "canvas": {
     "aspectRatio": "9:16",
     "widthPx": 1080,
@@ -9,7 +11,9 @@
   },
   "placements": {
     "universal_gcc_3_app": {
-      "label": "Universal 3-App GCC Safe Box (TikTok + Instagram Reels + Snapchat)",
+      "label": "Our working 3-app safe box (TikTok + Instagram Reels + Snapchat)",
+      "bandsBasis": "Our working estimates, not official platform specs",
+      "meetsMetaReelsFigures": false,
       "topPx": 250,
       "topPct": 13,
       "bottomPx": 500,
@@ -19,10 +23,12 @@
       "leftPx": 65,
       "leftPct": 6,
       "safeBox": { "widthPx": 842, "heightPx": 1170 },
-      "rtlArabicNote": "Arabic lines start on the right edge; preserve >= 173 px (16%) right margin so TikTok and Reels engagement icons never cover opening words."
+      "metaReelsNote": "Its top (250 px) and bottom (500 px) are smaller than Meta's published Reels figures (269 px and 672 px): on Reels, keep text, logos, prices and calls to action below the top 269 px and above the bottom 672 px.",
+      "rtlArabicNote": "Arabic lines start on the right edge, so this box keeps a 173 px (16%) right margin: our earlier Reels estimate, wider than our 162 px TikTok estimate and Meta's 6% (65 px), to keep the right-hand buttons of the apps' left-to-right layout off the opening words. TikTok also publishes Arabic right-to-left templates; check them for viewers who use the app in Arabic."
     },
     "tiktok_in_feed": {
       "label": "TikTok In-Feed Ads",
+      "bandsBasis": "Our working estimates, not official platform specs",
       "topPx": 211,
       "topPct": 11,
       "bottomPx": 500,
@@ -32,23 +38,33 @@
       "leftPx": 65,
       "leftPct": 6,
       "safeBox": { "widthPx": 853, "heightPx": 1209 },
-      "copyLimits": { "adTextRecommendedMaxChars": 100 }
+      "officialTemplates": {
+        "url": "https://ads.tiktok.com/resources/help/article/tiktok-auction-in-feed-ads",
+        "note": "TikTok publishes downloadable In-Feed safe-zone templates: standard left-to-right versions for all regions except the Arabic region, and Arabic right-to-left versions, each with and without an anchor. TikTok says the safe zone depends on the video's orientation (vertical, horizontal or square), the ad caption's length and any added formats."
+      },
+      "copyLimits": { "adTextRecommendedMaxChars": 100 },
+      "copyLimitsNote": "TikTok's ad preview page gives 100 English characters as the maximum for ad text and recommends 4-60 so it isn't cut off (https://ads.tiktok.com/standalone-preview/home)."
     },
     "instagram_reels": {
       "label": "Instagram Reels / Meta Ads",
-      "topPx": 250,
-      "topPct": 13,
-      "bottomPx": 422,
-      "bottomPct": 22,
-      "rightPx": 173,
-      "rightPct": 16,
+      "bandsBasis": "Meta's published Instagram Reels ad specs",
+      "officialSource": "https://www.facebook.com/business/ads-guide/update/video/instagram-reels",
+      "topPx": 269,
+      "topPct": 14,
+      "bottomPx": 672,
+      "bottomPct": 35,
+      "rightPx": 65,
+      "rightPct": 6,
       "leftPx": 65,
       "leftPct": 6,
-      "safeBox": { "widthPx": 842, "heightPx": 1248 },
-      "copyLimits": { "primaryTextAboveFoldChars": 125, "headlineMaxChars": 40 }
+      "safeBox": { "widthPx": 950, "heightPx": 979 },
+      "pixelNote": "Meta gives percentages; the pixel values apply them to 1080 x 1920 and round (14% of 1920 = 268.8, 6% of 1080 = 64.8).",
+      "disclaimerNote": "If a Reels ad carries a disclaimer, Meta asks for the bottom 40% (768 px) to stay free of text, logos and other key creative elements (https://www.facebook.com/business/help/980593475366490).",
+      "copyLimits": { "primaryTextRecommendedChars": 44 }
     },
     "snapchat_top_snap": {
       "label": "Snapchat Ads (Top Snap)",
+      "bandsBasis": "Our working estimates, not official platform specs",
       "topPx": 192,
       "topPct": 10,
       "bottomPx": 365,
@@ -58,7 +74,12 @@
       "leftPx": 54,
       "leftPct": 5,
       "safeBox": { "widthPx": 972, "heightPx": 1363 },
-      "copyLimits": { "brandNameMaxChars": 25, "headlineMaxChars": 34 }
+      "officialGuidance": {
+        "url": "https://businesshelp.snapchat.com/s/article/safe-zones?language=en_US",
+        "note": "Snapchat says each ad format has defined top, bottom and side buffers and points advertisers to the Safe Zone toggle in Ads Manager; the article lists no pixel figures."
+      },
+      "copyLimits": { "brandNameMaxChars": 32, "headlineMaxChars": 34 },
+      "copyLimitsSource": "https://businesshelp.snapchat.com/s/article/top-snap-specs?language=en_US"
     }
   }
 }
