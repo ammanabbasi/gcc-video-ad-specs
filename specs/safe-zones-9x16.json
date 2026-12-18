@@ -1,19 +1,27 @@
 {
-  "schemaVersion": "2.0.0",
+  "schemaVersion": "2.1.0",
   "updated": "2026-12-17",
   "source": "https://www.gulfadstudio.com/tools/safe-zone-checker",
-  "note": "Instagram Reels bands follow Meta's published Reels ad specs. The TikTok, Snapchat and 3-app bands are Gulf Ad Studio's working estimates, not official platform specs: before launch, check TikTok's downloadable safe-zone templates (including Arabic right-to-left versions) and the Safe Zone toggle in Snapchat Ads Manager.",
-  "checkerNote": "The Safe Zone Checker at the source URL still draws our earlier Reels estimate (250 px top, 422 px bottom, 173 px right); the instagram_reels bands below follow Meta's figures.",
+  "note": "Each placement's figures come from its own bandsBasis. Instagram Reels follows Meta's published Reels ad specs, and the TikTok placements are measured from TikTok's own In-Feed safe-zone templates (standard and Arabic right-to-left). The Snapchat and 3-app bands are Gulf Ad Studio's working estimates, not official platform specs: check the Safe Zone toggle in Snapchat Ads Manager before launch.",
+  "checkerNote": "The site's Safe Zone Checker (the source URL), approval sandbox and benchmarks guide still draw our earlier estimates for Reels (250 px top, 422 px bottom, 173 px right) and TikTok (211 px top, 500 px bottom, 162 px right); the instagram_reels and tiktok placements below follow Meta's and TikTok's own figures.",
   "canvas": {
     "aspectRatio": "9:16",
     "widthPx": 1080,
     "heightPx": 1920
   },
+  "combinedOfficialArea": {
+    "note": "The area that clears Meta's Reels figures and both TikTok templates in one export (it also sits inside our Snapchat estimate): two rectangles, wider above y 840 than below it.",
+    "rects": [
+      { "xPx": 120, "yPx": 269, "widthPx": 840, "heightPx": 571 },
+      { "xPx": 300, "yPx": 840, "widthPx": 480, "heightPx": 408 }
+    ]
+  },
   "placements": {
     "universal_gcc_3_app": {
-      "label": "Our working 3-app safe box (TikTok + Instagram Reels + Snapchat)",
+      "label": "Our working 3-app box (an older estimate that does not clear Meta's or TikTok's published figures)",
       "bandsBasis": "Our working estimates, not official platform specs",
       "meetsMetaReelsFigures": false,
+      "meetsTikTokTemplates": false,
       "topPx": 250,
       "topPct": 13,
       "bottomPx": 500,
@@ -22,28 +30,63 @@
       "rightPct": 16,
       "leftPx": 65,
       "leftPct": 6,
-      "safeBox": { "widthPx": 842, "heightPx": 1170 },
+      "safeBox": { "widthPx": 842, "heightPx": 1170, "xPx": 65, "yPx": 250 },
       "metaReelsNote": "Its top (250 px) and bottom (500 px) are smaller than Meta's published Reels figures (269 px and 672 px): on Reels, keep text, logos, prices and calls to action below the top 269 px and above the bottom 672 px.",
-      "rtlArabicNote": "Arabic lines start on the right edge, so this box keeps a 173 px (16%) right margin: our earlier Reels estimate, wider than our 162 px TikTok estimate and Meta's 6% (65 px), to keep the right-hand buttons of the apps' left-to-right layout off the opening words. TikTok also publishes Arabic right-to-left templates; check them for viewers who use the app in Arabic."
+      "tiktokTemplateNote": "Its bottom (500 px) and left side (65 px) fall short of both TikTok templates (660 px and 120 px). Below y 840 its button side also falls short of 300 px: 173 px on the right for the standard template, 65 px on the left for the Arabic one.",
+      "combinedAreaNote": "For one export that clears Meta's Reels figures and both TikTok templates, use combinedOfficialArea at the top of this file.",
+      "rtlArabicNote": "Arabic lines start on the right. This box keeps a 173 px (16%) right margin, our earlier Reels estimate. TikTok's button column needs 300 px from the edge below y 840: on the right in the standard template (keep Arabic lines left of x 780 there) and on the left in the Arabic right-to-left template (x 120 to x 300, where long Arabic lines end)."
     },
     "tiktok_in_feed": {
-      "label": "TikTok In-Feed Ads",
-      "bandsBasis": "Our working estimates, not official platform specs",
-      "topPx": 211,
-      "topPct": 11,
-      "bottomPx": 500,
-      "bottomPct": 26,
-      "rightPx": 162,
-      "rightPct": 15,
-      "leftPx": 65,
-      "leftPct": 6,
-      "safeBox": { "widthPx": 853, "heightPx": 1209 },
+      "label": "TikTok In-Feed Ads (standard version)",
+      "bandsBasis": "TikTok's published In-Feed safe-zone template (standard version), labelled in 720 x 1280 units (the file is a 4x export, 2880 x 5120) and scaled to 1080 x 1920. The template marks the sides in blue and the top, the bottom and a side column in pink, with no legend; we treat all of them as keep-clear and read the column as the action buttons.",
+      "topPx": 240,
+      "topPct": 12.5,
+      "bottomPx": 660,
+      "bottomPct": 34.4,
+      "rightPx": 300,
+      "rightPct": 27.8,
+      "leftPx": 120,
+      "leftPct": 11.1,
+      "safeBox": { "widthPx": 660, "heightPx": 1020, "xPx": 120, "yPx": 240 },
+      "buttonColumn": {
+        "side": "right",
+        "widthPx": 180,
+        "clearFromEdgePx": 300,
+        "fromYPx": 840,
+        "note": "Our reading of the template's pink side column: 180 px wide, just inward of the 120 px side margin (x 780 to x 960), covering the lower 1080 px. Above y 840 the right side needs only the 120 px margin, leaving 840 x 600 px clear there; rightPx and safeBox use the full 300 px."
+      },
+      "templateFigures720x1280": { "topPx": 160, "bottomPx": 440, "sidePx": 80, "buttonColumnWidthPx": 120, "buttonColumnHeightPx": 720 },
       "officialTemplates": {
         "url": "https://ads.tiktok.com/resources/help/article/tiktok-auction-in-feed-ads",
-        "note": "TikTok publishes downloadable In-Feed safe-zone templates: standard left-to-right versions for all regions except the Arabic region, and Arabic right-to-left versions, each with and without an anchor. TikTok says the safe zone depends on the video's orientation (vertical, horizontal or square), the ad caption's length and any added formats."
+        "note": "TikTok publishes downloadable In-Feed safe-zone templates: a standard version, which it tells all regions except the Arabic region (not defined on the page) to use, and an Arabic right-to-left version, each also with an anchor variant for ads with anchors (not covered here). This placement is measured from the standard template (In-Feed-Standard Version LTR.zip). TikTok says the safe zone depends on the video's orientation (vertical, horizontal or square), the ad caption's length and any added formats."
       },
       "copyLimits": { "adTextRecommendedMaxChars": 100 },
       "copyLimitsNote": "TikTok's ad preview page gives 100 English characters as the maximum for ad text and recommends 4-60 so it isn't cut off (https://ads.tiktok.com/standalone-preview/home)."
+    },
+    "tiktok_in_feed_arabic_rtl": {
+      "label": "TikTok In-Feed Ads (Arabic right-to-left version)",
+      "bandsBasis": "TikTok's published In-Feed safe-zone template (Arabic right-to-left version), labelled in 720 x 1280 units (the file is a 4x export, 2880 x 5120) and scaled to 1080 x 1920. The template marks the sides in blue and the top, the bottom and a side column in pink, with no legend; we treat all of them as keep-clear and read the column as the action buttons.",
+      "topPx": 240,
+      "topPct": 12.5,
+      "bottomPx": 660,
+      "bottomPct": 34.4,
+      "rightPx": 120,
+      "rightPct": 11.1,
+      "leftPx": 300,
+      "leftPct": 27.8,
+      "safeBox": { "widthPx": 660, "heightPx": 1020, "xPx": 300, "yPx": 240 },
+      "buttonColumn": {
+        "side": "left",
+        "widthPx": 180,
+        "clearFromEdgePx": 300,
+        "fromYPx": 840,
+        "note": "Our reading of the template's pink side column, mirrored from the standard template: on the left (x 120 to x 300), covering the lower 1080 px. Above y 840 the left side needs only the 120 px margin; leftPx and safeBox use the full 300 px."
+      },
+      "templateFigures720x1280": { "topPx": 160, "bottomPx": 440, "sidePx": 80, "buttonColumnWidthPx": 120, "buttonColumnHeightPx": 720 },
+      "officialTemplates": {
+        "url": "https://ads.tiktok.com/resources/help/article/tiktok-auction-in-feed-ads",
+        "note": "Measured from TikTok's Arabic right-to-left In-Feed template (In-Feed - Arabic Version RTL.zip), which TikTok offers for the Arabic region; its zones are the standard template's, mirrored."
+      }
     },
     "instagram_reels": {
       "label": "Instagram Reels / Meta Ads",
@@ -57,7 +100,7 @@
       "rightPct": 6,
       "leftPx": 65,
       "leftPct": 6,
-      "safeBox": { "widthPx": 950, "heightPx": 979 },
+      "safeBox": { "widthPx": 950, "heightPx": 979, "xPx": 65, "yPx": 269 },
       "pixelNote": "Meta gives percentages; the pixel values apply them to 1080 x 1920 and round (14% of 1920 = 268.8, 6% of 1080 = 64.8).",
       "disclaimerNote": "If a Reels ad carries a disclaimer, Meta asks for the bottom 40% (768 px) to stay free of text, logos and other key creative elements (https://www.facebook.com/business/help/980593475366490).",
       "copyLimits": { "primaryTextRecommendedChars": 44 }
@@ -73,7 +116,7 @@
       "rightPct": 5,
       "leftPx": 54,
       "leftPct": 5,
-      "safeBox": { "widthPx": 972, "heightPx": 1363 },
+      "safeBox": { "widthPx": 972, "heightPx": 1363, "xPx": 54, "yPx": 192 },
       "officialGuidance": {
         "url": "https://businesshelp.snapchat.com/s/article/safe-zones?language=en_US",
         "note": "Snapchat says each ad format has defined top, bottom and side buffers and points advertisers to the Safe Zone toggle in Ads Manager; the article lists no pixel figures."

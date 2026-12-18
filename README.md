@@ -8,9 +8,9 @@ Maintained by **[Gulf Ad Studio](https://www.gulfadstudio.com)** — a pay-per-c
 
 ## 7 Free Interactive GCC Ad Tools (Zero Login, Browser-Only)
 
-Use our free, zero-upload browser utilities built on these specifications:
+Use our free, zero-upload browser utilities built on these specifications. The site's safe-zone overlays (the Safe Zone Checker, the approval sandbox and the benchmarks guide) still draw our earlier Reels and TikTok estimates (`422 px` and `500 px` bottom); Meta's and TikTok's own figures are in the summary below.
 
-- **[9:16 Safe Zone Checker + 1080×1920 PNG Templates](https://www.gulfadstudio.com/tools/safe-zone-checker)** ([العربية](https://www.gulfadstudio.com/ar/tools/safe-zone-checker)) — Drop any local `1080 × 1920` MP4/MOV/image in your browser (never uploaded), inspect TikTok/Reels/Snapchat overlays + Arabic RTL lower-third fit, and download transparent `1080 × 1920` PNG overlays for CapCut, Premiere Pro, or Canva. Its Reels overlay is still our earlier estimate (`422 px` bottom); Meta's Reels figures are in the summary below.
+- **[9:16 Safe Zone Checker + 1080×1920 PNG Templates](https://www.gulfadstudio.com/tools/safe-zone-checker)** ([العربية](https://www.gulfadstudio.com/ar/tools/safe-zone-checker)) — Drop any local `1080 × 1920` MP4/MOV/image in your browser (never uploaded), inspect TikTok/Reels/Snapchat overlays + Arabic RTL lower-third fit, and download transparent `1080 × 1920` PNG overlays for CapCut, Premiere Pro, or Canva.
 - **[GCC WhatsApp (`wa.me`), QR Code & UTM Ad Link Builder](https://www.gulfadstudio.com/tools/whatsapp-ad-link-generator)** ([العربية](https://www.gulfadstudio.com/ar/tools/whatsapp-ad-link-generator)) — Validate all 6 GCC calling codes (`+966`, `+971`, `+974`, `+965`, `+973`, `+968`), auto-strip erroneous local trunk zeros (`+966 05...`), download scannable SVG/PNG QR codes, copy EN/AR Meta CTWA quick-reply icebreakers, and build platform UTM links.
 - **[2027 GCC Campaign Calendar & `.ics` Launch Planner](https://www.gulfadstudio.com/tools/gcc-campaign-calendar)** ([العربية](https://www.gulfadstudio.com/ar/tools/gcc-campaign-calendar)) — Filter late-2026 & full-2027 Hijri and civic occasions across all 6 GCC countries (including Ramadan 2027 + Saudi Founding Day overlap) with backwards `-21d`/`-14d`/`-7d` milestones and 1-click `.ics` calendar downloads.
 - **[GCC Ad Compliance, Claim & Khaleeji Dialect Checker](https://www.gulfadstudio.com/tools/gcc-ad-compliance-checker)** ([العربية](https://www.gulfadstudio.com/ar/tools/gcc-ad-compliance-checker)) — Deterministic EN/AR pre-flight scanner for risky claims, stiff MSA / cross-GCC dialect slips, Arabic calques, and Country × Vertical permit checklists (KSA MoC/Mawthooq/SFDA/MOH/Fal, UAE Media Council/DHA/DLD Trakheesi, Qatar MOCI).
@@ -21,11 +21,11 @@ Use our free, zero-upload browser utilities built on these specifications:
 
 ---
 
-## What's Included (`v2.0.0`)
+## What's Included (`v2.1.0`)
 
 | File | Description |
 | :--- | :--- |
-| [`specs/safe-zones-9x16.json`](./specs/safe-zones-9x16.json) | `1080 × 1920` pixel and percentage margins: Meta's published Instagram Reels figures (14% top, 35% bottom, 6% each side), plus our working estimates, not official platform specs, for TikTok In-Feed, Snapchat Top Snap and our 3-app safe box (`842 × 1170 px`, which leaves less room at the top and bottom than Meta's Reels figures). |
+| [`specs/safe-zones-9x16.json`](./specs/safe-zones-9x16.json) | `1080 × 1920` pixel and percentage margins: Meta's published Instagram Reels figures (14% top, 35% bottom, 6% each side) and TikTok's own In-Feed templates (standard and Arabic right-to-left), plus our working estimates, not official platform specs, for Snapchat Top Snap and our older 3-app box (`842 × 1170 px`, which does not clear Meta's or TikTok's figures), and the area that clears Meta's Reels figures and both TikTok templates. |
 | [`specs/gcc-markets.json`](./specs/gcc-markets.json) | All 6 GCC markets: ISO2 code, E.164 calling code, national number lengths & regex, currency, standard VAT rate (`SA 15%`, `BH 10%`, `AE/OM 5%`, `QA/KW 0%`), IANA timezone, official weekend days, spoken dialect, and civic holidays. |
 | [`specs/gcc-2027-holidays.json`](./specs/gcc-2027-holidays.json) | 2027 seasonal commercial calendar (projected Ramadan 2027 overlap with Saudi Founding Day and Kuwait National & Liberation Days, Eid Al-Fitr 2027, Oman National Day moved to Nov 20–21 under Royal Decree 15/2025, UAE Commemoration Day no-sale note). |
 | [`specs/gcc-ad-compliance-permits.json`](./specs/gcc-ad-compliance-permits.json) | Informational 6-GCC × regulated vertical permit authority matrix (MoC, GAMR Mawthooq, SFDA, MOH, REGA Fal, UAE Media Council, DHA, DLD Trakheesi, Qatar MOCI, NHRA, CPA). |
@@ -38,18 +38,19 @@ Use our free, zero-upload browser utilities built on these specifications:
 
 ## `1080 × 1920` Safe-Zone Summary
 
-Meta publishes figures for Instagram Reels: leave at least 14% of the top, 35% of the bottom and 6% of each side free of text, logos and other key elements. The TikTok, Snapchat and 3-app rows are our working estimates, not official platform specs. TikTok publishes downloadable safe-zone templates, including Arabic right-to-left versions, and Snapchat shows its safe zone with the Safe Zone toggle in Ads Manager: check those before you launch.
+Meta publishes figures for Instagram Reels: leave at least 14% of the top, 35% of the bottom and 6% of each side free of text, logos and other key elements. TikTok publishes downloadable In-Feed safe-zone templates, and the TikTok rows below are measured from them: at `1080 × 1920` they keep `240 px` clear at the top, `660 px` at the bottom and `120 px` on each side, plus a `180 px` button column that makes the button side `300 px` from `y 840` down. The column is on the right in the standard template and on the left in the Arabic right-to-left template. TikTok tells every region except "the Arabic region" (which it does not define) to use the standard file, so for Gulf campaigns the area that clears both templates is the safe choice. These are TikTok's templates for ads without anchors; TikTok publishes separate ones for ads with anchors and says the safe zone also depends on the ad caption's length and any added formats, so check your own ad against them before you launch. The Snapchat and 3-app rows are our working estimates, not official platform specs; check the Safe Zone toggle in Snapchat Ads Manager before you launch.
 
-Our working 3-app box (**`842 × 1170 px`**) keeps headlines, prices, logos and **Arabic RTL lower-thirds** (which start on the right edge, where the TikTok and Reels buttons sit in the apps' left-to-right layout) clear of our TikTok and Snapchat estimates. For viewers who use TikTok in Arabic, check TikTok's Arabic right-to-left template. The box's top and bottom are smaller than Meta's Reels figures, so on Reels keep text, prices and calls to action below the top `269 px` and above the bottom `672 px`.
+To clear Meta's Reels figures and both TikTok templates in one export, keep headlines, prices, logos and calls to action **between `y 269` and `y 1248`, and between `x 300` and `x 780` below `y 840` (`x 120` to `x 960` above it)**: `combinedOfficialArea` in the JSON. Arabic lines start on the right: below `y 840`, keep them left of `x 780` for the standard template; in the Arabic template the button column is on the left (`x 120` to `x 300`), where long Arabic lines end. Neither Meta nor TikTok leaves room in the bottom third of the frame, so place lower-thirds above `y 1248`. Our working 3-app box (`842 × 1170 px`) is an older estimate that the Safe Zone Checker still draws. Its margins are thinner than Meta's at the top and bottom, and thinner than TikTok's at the bottom, on the left and on the button side below `y 840`, so it does not clear either platform's figures.
 
-| Placement | Top Clear | Bottom Clear | Right Clear | Left Clear | Safe Center Box |
+| Placement | Top Clear | Bottom Clear | Right Clear | Left Clear | Safe Box |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **3-app box** (our estimate) | `250 px` (13%) | `500 px` (26%) | `173 px` (16%) | `65 px` (6%) | **`842 × 1170 px`** |
-| **TikTok In-Feed Ads** (our estimate) | `211 px` (11%) | `500 px` (26%) | `162 px` (15%) | `65 px` (6%) | `853 × 1209 px` |
-| **Instagram Reels / Meta** (Meta's published figures) | `269 px` (14%) | `672 px` (35%) | `65 px` (6%) | `65 px` (6%) | `950 × 979 px` |
-| **Snapchat Ads (Top Snap)** (our estimate) | `192 px` (10%) | `365 px` (19%) | `54 px` (5%) | `54 px` (5%) | `972 × 1363 px` |
+| **3-app box** (our older estimate; does not clear Meta's or TikTok's figures) | `250 px` (13%) | `500 px` (26%) | `173 px` (16%) | `65 px` (6%) | `842 × 1170 px` (x 65–907) |
+| **TikTok In-Feed, standard** (TikTok's template) | `240 px` (12.5%) | `660 px` (34.4%) | `300 px` (27.8%) from `y 840` down, `120 px` above | `120 px` (11.1%) | `660 × 1020 px` (x 120–780) |
+| **TikTok In-Feed, Arabic RTL** (TikTok's template) | `240 px` (12.5%) | `660 px` (34.4%) | `120 px` (11.1%) | `300 px` (27.8%) from `y 840` down, `120 px` above | `660 × 1020 px` (x 300–960) |
+| **Instagram Reels / Meta** (Meta's published figures) | `269 px` (14%) | `672 px` (35%) | `65 px` (6%) | `65 px` (6%) | `950 × 979 px` (x 65–1015) |
+| **Snapchat Ads (Top Snap)** (our estimate) | `192 px` (10%) | `365 px` (19%) | `54 px` (5%) | `54 px` (5%) | `972 × 1363 px` (x 54–1026) |
 
-Reels pixels apply Meta's percentages to `1080 × 1920`, rounded. If a Reels ad carries a disclaimer, Meta asks for the bottom 40% (`768 px`) to stay clear.
+Reels pixels apply Meta's percentages to `1080 × 1920`, rounded. If a Reels ad carries a disclaimer, Meta asks for the bottom 40% (`768 px`) to stay clear. TikTok's template files are 4× exports (`2880 × 5120`) labelled in `720 × 1280` units (160 px top, 440 px bottom, 80 px sides, a 120 × 720 px column); the TikTok rows multiply those by 1.5. The templates mark the sides in blue and the top, the bottom and the column in pink, with no legend: we treat all of it as keep-clear and read the column as the action buttons. The TikTok safe boxes treat the button side as `300 px` for their full height.
 
 ---
 
@@ -80,13 +81,20 @@ const file = metaSubtitleFilename("ramadan-offer", "ar_AR"); // => "ramadan-offe
 - **Platform specs & minimums:**
   - Meta: [Instagram Reels ad specs](https://www.facebook.com/business/ads-guide/update/video/instagram-reels) (14% top, 35% bottom, 6% each side; 44-character primary text recommended); [captions for video ads](https://www.facebook.com/business/help/1675722002698686) and the [`.srt` naming convention](https://www.facebook.com/help/1528795707381162) (case-sensitive language and country codes; Arabic is `ar_AR`); [safe zones and Reels disclaimers](https://www.facebook.com/business/help/980593475366490).
   - Snapchat: [Single Image or Video (Top Snap) specs](https://businesshelp.snapchat.com/s/article/top-snap-specs?language=en_US) (brand name up to 32 characters, headline up to 34); [cost of Snapchat ads](https://businesshelp.snapchat.com/s/article/cost?language=en_US) (daily budget from USD 5); [safe zones](https://businesshelp.snapchat.com/s/article/safe-zones?language=en_US) (Safe Zone toggle in Ads Manager).
-  - TikTok: [In-Feed ad specs and downloadable safe-zone templates](https://ads.tiktok.com/resources/help/article/tiktok-auction-in-feed-ads), including Arabic right-to-left versions; [About Budget](https://ads.tiktok.com/resources/help/article/budget) (ad group budgets must exceed USD 20 a day); [ad preview page](https://ads.tiktok.com/standalone-preview/home) (ad text up to 100 characters, 4–60 recommended).
-- **Safe-zone pixel bands for TikTok, Snapchat and the 3-app box:** our working estimates, not official platform specs.
+  - TikTok: [In-Feed ad specs and downloadable safe-zone templates](https://ads.tiktok.com/resources/help/article/tiktok-auction-in-feed-ads) (standard and Arabic right-to-left; the TikTok rows are measured from them); [About Budget](https://ads.tiktok.com/resources/help/article/budget) (ad group budgets must exceed USD 20 a day); [ad preview page](https://ads.tiktok.com/standalone-preview/home) (ad text up to 100 characters, 4–60 recommended).
+- **Safe-zone pixel bands for Snapchat and the 3-app box:** our working estimates, not official platform specs.
 - **GCC civic dates & VAT:** Verified against official decrees including Oman Royal Decree 15/2025 (National Day moved to 20–21 November), Bahrain NBR 10% standard VAT (2022), and UAE official holiday naming (Eid Al Etihad, 2 December; Commemoration Day, 30 November).
 
 ---
 
 ## Changelog
+
+**v2.1.0 (17 December 2026): TikTok's own figures**
+
+- `tiktok_in_feed` now follows TikTok's standard In-Feed safe-zone template instead of our estimate. It was `211 px` top, `500 px` bottom, `162 px` right and `65 px` left; it is now `240 px` top, `660 px` bottom, `300 px` right (a `180 px` button column from `y 840` down; `120 px` above it) and `120 px` left, with a safe box of `660 × 1020 px` at `x 120–780`.
+- New placement `tiktok_in_feed_arabic_rtl` follows TikTok's Arabic right-to-left template: the same figures with the button column on the left, safe box at `x 300–960`.
+- New fields: top-level `combinedOfficialArea` (the area that clears Meta's Reels figures and both TikTok templates); `xPx` and `yPx` on every `safeBox`; `buttonColumn` and `templateFigures720x1280` on both TikTok placements; and on the 3-app box, `meetsTikTokTemplates: false`, `tiktokTemplateNote` and `combinedAreaNote`.
+- Updated text: the top-level `note` and `checkerNote`; the 3-app box's `label` and `rtlArabicNote`; and `tiktok_in_feed`'s `label`, `bandsBasis` and `officialTemplates.note`.
 
 **v2.0.0 (17 December 2026): corrections, with breaking changes**
 
