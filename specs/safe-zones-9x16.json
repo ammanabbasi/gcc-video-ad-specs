@@ -1,9 +1,9 @@
 {
-  "schemaVersion": "2.1.0",
-  "updated": "2026-12-17",
+  "schemaVersion": "3.0.0",
+  "updated": "2026-12-18",
   "source": "https://www.gulfadstudio.com/tools/safe-zone-checker",
   "note": "Each placement's figures come from its own bandsBasis. Instagram Reels follows Meta's published Reels ad specs, and the TikTok placements are measured from TikTok's own In-Feed safe-zone templates (standard and Arabic right-to-left). The Snapchat and 3-app bands are Gulf Ad Studio's working estimates, not official platform specs: check the Safe Zone toggle in Snapchat Ads Manager before launch.",
-  "checkerNote": "The site's Safe Zone Checker (the source URL), approval sandbox and benchmarks guide still draw our earlier estimates for Reels (250 px top, 422 px bottom, 173 px right) and TikTok (211 px top, 500 px bottom, 162 px right); the instagram_reels and tiktok placements below follow Meta's and TikTok's own figures.",
+  "checkerNote": "Since 18 December 2026 the site's Safe Zone Checker (the source URL) and approval sandbox draw, and its benchmarks guide quotes, Meta's Reels figures (269 px top, 672 px bottom, 65 px each side) and TikTok's In-Feed templates (240 px top, 660 px bottom, 120 px each side, and a 180 px button column that makes the button side 300 px from y 840 down, on the right in the standard template and on the left in the Arabic one; the overlays draw both). The checker and the sandbox both draw our Snapchat estimate (snapchat_top_snap); the checker and the guide label it as ours. The checker's All 3 overlay is combinedOfficialArea; before that date it was the 3-app box (universal_gcc_3_app), and the checker's Reels and TikTok overlays were our earlier estimates.",
   "canvas": {
     "aspectRatio": "9:16",
     "widthPx": 1080,
