@@ -1,16 +1,16 @@
 {
-  "schemaVersion": "3.0.0",
-  "updated": "2026-12-18",
+  "schemaVersion": "3.1.0",
+  "updated": "2026-12-29",
   "source": "https://www.gulfadstudio.com/tools/safe-zone-checker",
-  "note": "Each placement's figures come from its own bandsBasis. Instagram Reels follows Meta's published Reels ad specs, and the TikTok placements are measured from TikTok's own In-Feed safe-zone templates (standard and Arabic right-to-left). The Snapchat and 3-app bands are Gulf Ad Studio's working estimates, not official platform specs: check the Safe Zone toggle in Snapchat Ads Manager before launch.",
-  "checkerNote": "Since 18 December 2026 the site's Safe Zone Checker (the source URL) and approval sandbox draw, and its benchmarks guide quotes, Meta's Reels figures (269 px top, 672 px bottom, 65 px each side) and TikTok's In-Feed templates (240 px top, 660 px bottom, 120 px each side, and a 180 px button column that makes the button side 300 px from y 840 down, on the right in the standard template and on the left in the Arabic one; the overlays draw both). The checker and the sandbox both draw our Snapchat estimate (snapchat_top_snap); the checker and the guide label it as ours. The checker's All 3 overlay is combinedOfficialArea; before that date it was the 3-app box (universal_gcc_3_app), and the checker's Reels and TikTok overlays were our earlier estimates.",
+  "note": "Each placement's figures come from its own bandsBasis. Instagram Reels follows Meta's published Reels ad specs, and the TikTok placements are measured from TikTok's own In-Feed safe-zone templates (standard and Arabic right-to-left). The Snapchat placement follows the diagram on Snapchat's own safe-zones page. Only the older 3-app box is Gulf Ad Studio's working estimate. Check the Safe Zone toggle in Snapchat Ads Manager before launch.",
+  "checkerNote": "Since 18 December 2026 the site's Safe Zone Checker (the source URL) and approval sandbox draw, and its benchmarks guide quotes, Meta's Reels figures (269 px top, 672 px bottom, 65 px each side) and TikTok's In-Feed templates (240 px top, 660 px bottom, 120 px each side, and a 180 px button column that makes the button side 300 px from y 840 down, on the right in the standard template and on the left in the Arabic one; the overlays draw both). Since 29 December 2026 the checker and the sandbox also draw Snapchat's own figures (snapchat_top_snap: 192 px top, 672 px bottom, 65 px each side and 162 px on the right from y 1056 down) instead of our earlier Snapchat estimate. The checker's All 3 overlay is combinedOfficialArea; before that date it was the 3-app box (universal_gcc_3_app), and the checker's Reels and TikTok overlays were our earlier estimates.",
   "canvas": {
     "aspectRatio": "9:16",
     "widthPx": 1080,
     "heightPx": 1920
   },
   "combinedOfficialArea": {
-    "note": "The area that clears Meta's Reels figures and both TikTok templates in one export (it also sits inside our Snapchat estimate): two rectangles, wider above y 840 than below it.",
+    "note": "The area that clears Meta's Reels figures, both TikTok templates and Snapchat's figures in one export: two rectangles, wider above y 840 than below it.",
     "rects": [
       { "xPx": 120, "yPx": 269, "widthPx": 840, "heightPx": 571 },
       { "xPx": 300, "yPx": 840, "widthPx": 480, "heightPx": 408 }
@@ -107,19 +107,25 @@
     },
     "snapchat_top_snap": {
       "label": "Snapchat Ads (Top Snap)",
-      "bandsBasis": "Our working estimates, not official platform specs",
+      "bandsBasis": "The diagram on Snapchat's own safe-zones page (percentages), applied to 1080 x 1920 and rounded",
       "topPx": 192,
       "topPct": 10,
-      "bottomPx": 365,
-      "bottomPct": 19,
-      "rightPx": 54,
-      "rightPct": 5,
-      "leftPx": 54,
-      "leftPct": 5,
-      "safeBox": { "widthPx": 972, "heightPx": 1363, "xPx": 54, "yPx": 192 },
+      "bottomPx": 672,
+      "bottomPct": 35,
+      "rightPx": 162,
+      "rightPct": 15,
+      "leftPx": 65,
+      "leftPct": 6,
+      "safeBox": { "widthPx": 853, "heightPx": 1056, "xPx": 65, "yPx": 192 },
+      "buttonColumn": {
+        "side": "right",
+        "clearFromEdgePx": 162,
+        "fromYPx": 1056,
+        "note": "The 15% on the right applies to the lowest 45% of the frame (from y 1056 down). Above y 1056 the right side needs only the 6% margin (65 px), leaving 950 px clear there; rightPx and safeBox use the full 162 px."
+      },
       "officialGuidance": {
         "url": "https://businesshelp.snapchat.com/s/article/safe-zones?language=en_US",
-        "note": "Snapchat says each ad format has defined top, bottom and side buffers and points advertisers to the Safe Zone toggle in Ads Manager; the article lists no pixel figures."
+        "note": "The diagram on the page gives 10% top, 35% bottom, 6% on each side, and 15% on the right within the lowest 45% of the frame. Read on 29 December 2026. Snapchat gives percentages, not pixels, and points advertisers to the Safe Zone toggle in Ads Manager."
       },
       "copyLimits": { "brandNameMaxChars": 32, "headlineMaxChars": 34 },
       "copyLimitsSource": "https://businesshelp.snapchat.com/s/article/top-snap-specs?language=en_US"
