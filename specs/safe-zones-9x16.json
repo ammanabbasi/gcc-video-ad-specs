@@ -1,6 +1,6 @@
 {
-  "schemaVersion": "3.1.0",
-  "updated": "2026-12-29",
+  "schemaVersion": "3.2.0",
+  "updated": "2026-12-30",
   "source": "https://www.gulfadstudio.com/tools/safe-zone-checker",
   "note": "Each placement's figures come from its own bandsBasis. Instagram Reels follows Meta's published Reels ad specs, and the TikTok placements are measured from TikTok's own In-Feed safe-zone templates (standard and Arabic right-to-left). The Snapchat placement follows the diagram on Snapchat's own safe-zones page. Only the older 3-app box is Gulf Ad Studio's working estimate. Check the Safe Zone toggle in Snapchat Ads Manager before launch.",
   "checkerNote": "Since 18 December 2026 the site's Safe Zone Checker (the source URL) and approval sandbox draw, and its benchmarks guide quotes, Meta's Reels figures (269 px top, 672 px bottom, 65 px each side) and TikTok's In-Feed templates (240 px top, 660 px bottom, 120 px each side, and a 180 px button column that makes the button side 300 px from y 840 down, on the right in the standard template and on the left in the Arabic one; the overlays draw both). Since 29 December 2026 the checker and the sandbox also draw Snapchat's own figures (snapchat_top_snap: 192 px top, 672 px bottom, 65 px each side and 162 px on the right from y 1056 down) instead of our earlier Snapchat estimate. The checker's All 3 overlay is combinedOfficialArea; before that date it was the 3-app box (universal_gcc_3_app), and the checker's Reels and TikTok overlays were our earlier estimates.",
@@ -33,7 +33,7 @@
       "safeBox": { "widthPx": 842, "heightPx": 1170, "xPx": 65, "yPx": 250 },
       "metaReelsNote": "Its top (250 px) and bottom (500 px) are smaller than Meta's published Reels figures (269 px and 672 px): on Reels, keep text, logos, prices and calls to action below the top 269 px and above the bottom 672 px.",
       "tiktokTemplateNote": "Its bottom (500 px) and left side (65 px) fall short of both TikTok templates (660 px and 120 px). Below y 840 its button side also falls short of 300 px: 173 px on the right for the standard template, 65 px on the left for the Arabic one.",
-      "combinedAreaNote": "For one export that clears Meta's Reels figures and both TikTok templates, use combinedOfficialArea at the top of this file.",
+      "combinedAreaNote": "For one export that clears Meta's Reels figures, both TikTok templates and Snapchat's figures, use combinedOfficialArea at the top of this file.",
       "rtlArabicNote": "Arabic lines start on the right. This box keeps a 173 px (16%) right margin, our earlier Reels estimate. TikTok's button column needs 300 px from the edge below y 840: on the right in the standard template (keep Arabic lines left of x 780 there) and on the left in the Arabic right-to-left template (x 120 to x 300, where long Arabic lines end)."
     },
     "tiktok_in_feed": {
@@ -125,7 +125,7 @@
       },
       "officialGuidance": {
         "url": "https://businesshelp.snapchat.com/s/article/safe-zones?language=en_US",
-        "note": "The diagram on the page gives 10% top, 35% bottom, 6% on each side, and 15% on the right within the lowest 45% of the frame. Read on 29 December 2026. Snapchat gives percentages, not pixels, and points advertisers to the Safe Zone toggle in Ads Manager."
+        "note": "The diagram on the page gives 10% top, 35% bottom, 6% on each side, and 15% on the right within the lowest 45% of the frame. Read on 29 December 2026. Snapchat shows no separate Arabic version. It gives percentages, not pixels, and points advertisers to the Safe Zone toggle in Ads Manager."
       },
       "copyLimits": { "brandNameMaxChars": 32, "headlineMaxChars": 34 },
       "copyLimitsSource": "https://businesshelp.snapchat.com/s/article/top-snap-specs?language=en_US"

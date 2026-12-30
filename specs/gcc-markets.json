@@ -1,6 +1,6 @@
 {
-  "schemaVersion": "3.0.0",
-  "updated": "2026-12-18",
+  "schemaVersion": "3.2.0",
+  "updated": "2026-12-30",
   "source": "https://www.gulfadstudio.com/guides/gcc-short-form-video-ad-benchmarks-2026-2027",
   "adReachNote": "dataReportalDigital2027 holds Snapchat and Instagram potential ad reach as published in DataReportal's Digital 2027 country reports (4-5 November 2026), which take it from the platforms' ad tools in late 2026; DataReportal stresses that ad reach is not the same as monthly active users. Adding the six markets gives 38.83 million on Snapchat and 36.00 million on Instagram, but those totals add six reports, so they are not a count of distinct people.",
   "markets": [
@@ -38,6 +38,7 @@
       "standardVatPct": 5,
       "timeZone": "Asia/Dubai",
       "weekendDays": ["Saturday", "Sunday"],
+      "weekendNote": "Sharjah's government has a three-day weekend, Friday to Sunday (https://u.ae/en/information-and-services/jobs/sector-of-employment/working-in-uae-government-sector/working-hours-in-the-public-sector).",
       "dialect": "Emirati",
       "dataReportalDigital2027": {
         "snapchatAdReachMillions": 5.09,
@@ -135,7 +136,7 @@
       },
       "civicDates": [
         { "name": "Omani Women's Day", "date": "10-17" },
-        { "name": "Oman National Day", "date": "11-20", "endDate": "11-21", "commercialNote": "Moved from Nov 18 to Nov 20-21 under Royal Decree 15/2025." }
+        { "name": "Oman National Day", "date": "11-20", "endDate": "11-21", "commercialNote": "Moved from Nov 18 to Nov 20-21 under Royal Decree 15/2025. The days off can differ: in 2027 they are Nov 24-25." }
       ]
     }
   ]

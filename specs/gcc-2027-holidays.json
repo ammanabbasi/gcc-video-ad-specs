@@ -1,17 +1,40 @@
 {
-  "schemaVersion": "1.0.0",
+  "schemaVersion": "3.2.0",
   "year": 2027,
-  "updated": "2026-12-06",
+  "updated": "2026-12-30",
   "source": "https://www.gulfadstudio.com/guides/ramadan-ads-gcc-2027",
-  "hijriDisclaimer": "Islamic (Hijri) dates are subject to official moon sighting in each GCC country.",
+  "hijriDisclaimer": "Islamic (Hijri) dates are subject to official moon sighting in each GCC country. Every event with projectedStart instead of date is such a projection and can move by a day.",
   "events": [
+    {
+      "id": "oman-accession-day-holiday-2027",
+      "name": "Sultan's Accession Day (public holiday)",
+      "markets": ["OM"],
+      "date": "2027-01-14",
+      "sources": [
+        { "label": "Times of Oman: public holidays for 2027", "url": "https://timesofoman.com/article/180736-oman-announces-public-holidays-for-2027" }
+      ]
+    },
+    {
+      "id": "uae-hag-al-laila-2027",
+      "name": "Hag Al Laila",
+      "markets": ["AE"],
+      "projectedStart": "2027-01-22",
+      "dateNote": "The evening of 14 Shaban, about two weeks before Ramadan.",
+      "sources": [
+        { "label": "Gulf News: What is Hag Al Laila? (the eve of the 15th of Shaban)", "url": "https://gulfnews.com/living-in-uae/ask-us/what-is-hag-al-laila-uae-1.500421158" }
+      ]
+    },
     {
       "id": "ramadan-2027",
       "name": "Ramadan 1448 AH",
       "markets": ["SA", "AE", "QA", "KW", "BH", "OM"],
-      "projectedStart": "2027-02-07",
+      "projectedStart": "2027-02-08",
       "projectedEnd": "2027-03-08",
-      "commercialGuidance": "Prime-time video views shift to 22:00-02:00 local time after Taraweeh; prepare gifting, iftar/suhoor and Eid pre-order waves 2-3 weeks early."
+      "dateNote": "Possibly 9 February, subject to moon sighting.",
+      "commercialGuidance": "Test 22:00 local time first, after Taraweeh, instead of the usual 21:00: this is our suggested starting point, not a measured benchmark, and your own account insights decide. Prepare gifting, iftar/suhoor and Eid pre-order waves 2-3 weeks early.",
+      "sources": [
+        { "label": "Timeanddate: Ramadan 2027 projection (Saudi Arabia)", "url": "https://www.timeanddate.com/holidays/saudi-arabia/ramadan-begins" }
+      ]
     },
     {
       "id": "qatar-national-sport-day-2027",
@@ -19,6 +42,17 @@
       "markets": ["QA"],
       "date": "2027-02-09",
       "commercialGuidance": "Second Tuesday of February; active/community tone, not hard-discount sales."
+    },
+    {
+      "id": "mid-ramadan-childrens-night-2027",
+      "name": "Garangao (QA) / Gergean (KW) / Gergaoon (BH) / Qaranqasho (OM)",
+      "markets": ["QA", "KW", "BH", "OM"],
+      "projectedStart": "2027-02-21",
+      "dateNote": "The evening of 14 Ramadan, if Ramadan begins on 8 February. The UAE marks Hag Al Laila two weeks before Ramadan instead.",
+      "commercialGuidance": "Use the country's own name for the night; warm, family-first tone, never a hard sell.",
+      "sources": [
+        { "label": "Qatar Tribune: Garangao, a Ramadan heritage festivity celebrating mid-month", "url": "https://www.qatar-tribune.com/article/167483/opinion/garangao-a-ramadan-heritage-festivity-celebrating-mid-month" }
+      ]
     },
     {
       "id": "saudi-founding-day-2027",
@@ -40,7 +74,13 @@
       "name": "Eid Al-Fitr 1448 AH",
       "markets": ["SA", "AE", "QA", "KW", "BH", "OM"],
       "projectedStart": "2027-03-09",
-      "commercialGuidance": "Launch Eid fashion, gifting, sweets and clinic/salon booking reels during the last 10 nights of Ramadan."
+      "projectedEnd": "2027-03-11",
+      "dateNote": "9 March is the Umm al-Qura date; if Ramadan runs 30 days it is 10 March, the date Timeanddate lists as tentative.",
+      "commercialGuidance": "Launch Eid fashion, gifting, sweets and clinic/salon booking reels during the last 10 nights of Ramadan.",
+      "sources": [
+        { "label": "Timeanddate: Eid al-Fitr 2027 (Saudi Arabia, tentative)", "url": "https://www.timeanddate.com/holidays/saudi-arabia/eid-al-fitr" },
+        { "label": "IslamicFinder: special Islamic days (Eid al-Fitr, 9 March 2027)", "url": "https://www.islamicfinder.org/special-islamic-days/" }
+      ]
     },
     {
       "id": "saudi-flag-day-2027",
@@ -48,6 +88,29 @@
       "markets": ["SA"],
       "date": "2027-03-11",
       "commercialGuidance": "Greeting/pride tone only; never show the flag or Shahada in commercial creative."
+    },
+    {
+      "id": "arafah-day-2027",
+      "name": "Day of Arafah 1448 AH",
+      "markets": ["SA", "AE", "QA", "KW", "BH", "OM"],
+      "projectedStart": "2027-05-15",
+      "sources": [
+        { "label": "Timeanddate: Eid al-Adha 2027 (Saudi Arabia)", "url": "https://www.timeanddate.com/holidays/saudi-arabia/eid-al-adha" },
+        { "label": "IslamicFinder: special Islamic days", "url": "https://www.islamicfinder.org/special-islamic-days/" }
+      ]
+    },
+    {
+      "id": "eid-al-adha-2027",
+      "name": "Eid Al-Adha 1448 AH",
+      "markets": ["SA", "AE", "QA", "KW", "BH", "OM"],
+      "projectedStart": "2027-05-16",
+      "projectedEnd": "2027-05-18",
+      "dateNote": "The Days of Tashreeq run to 19 May. Final dates, and each country's days off, are confirmed after the Dhul Hijjah crescent sighting about ten days earlier.",
+      "commercialGuidance": "Have staycation, family dining, gifting, fashion, salon and car rental ads ready by early May.",
+      "sources": [
+        { "label": "Timeanddate: Eid al-Adha 2027 (Saudi Arabia)", "url": "https://www.timeanddate.com/holidays/saudi-arabia/eid-al-adha" },
+        { "label": "IslamicFinder: special Islamic days", "url": "https://www.islamicfinder.org/special-islamic-days/" }
+      ]
     },
     {
       "id": "emirati-womens-day-2027",
@@ -81,7 +144,13 @@
       "markets": ["OM"],
       "date": "2027-11-20",
       "endDate": "2027-11-21",
-      "commercialGuidance": "Observed 20-21 November per Royal Decree 15/2025."
+      "publicHolidayDates": ["2027-11-24", "2027-11-25"],
+      "dateNote": "The day itself is 20-21 November; the announced days off in 2027 are Wednesday 24 and Thursday 25 November.",
+      "commercialGuidance": "Observed 20-21 November per Royal Decree 15/2025. Date a greeting 20-21 November and a long-weekend offer by the announced days off.",
+      "sources": [
+        { "label": "Decree.om: Royal Decree 15/2025", "url": "https://decree.om/2025/rd20250015/" },
+        { "label": "Times of Oman: public holidays for 2027", "url": "https://timesofoman.com/article/180736-oman-announces-public-holidays-for-2027" }
+      ]
     },
     {
       "id": "white-friday-2027",
@@ -119,7 +188,11 @@
       "id": "qatar-national-day-2027",
       "name": "Qatar National Day",
       "markets": ["QA"],
-      "date": "2027-12-18"
+      "date": "2027-12-18",
+      "dateNote": "A Saturday in 2027, already part of Qatar's weekend. In 2021, the last time it fell on a Saturday, the Amiri Diwan made Sunday an official holiday, so treat Sunday 19 December 2027 as a possible day off until the announcement.",
+      "sources": [
+        { "label": "Gulf News: Qatar National Day", "url": "https://gulfnews.com/world/gulf/qatar/qatar-celebrates-its-national-day-1.84482380" }
+      ]
     }
   ]
 }

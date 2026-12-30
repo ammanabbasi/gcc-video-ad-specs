@@ -1,6 +1,6 @@
 {
-  "schemaVersion": "2.0.0",
-  "updated": "2026-12-17",
+  "schemaVersion": "3.2.0",
+  "updated": "2026-12-30",
   "source": "https://www.gulfadstudio.com/tools/arabic-srt-subtitle-fixer",
   "costTool": "https://www.gulfadstudio.com/tools/gcc-ad-roas-calculator",
   "adCopyCharacterLimits": {
@@ -10,6 +10,39 @@
     "snapchatHeadlineMax": 34
   },
   "adCopyCharacterLimitsNote": "Meta's Instagram Reels ad specs recommend 44 characters of primary text and list no headline (its Facebook Feed video specs recommend 50-150 characters and a 27-character headline). TikTok's ad preview page gives 100 English characters as the maximum for ad text and recommends 4-60. Snapchat's Single Image or Video (Top Snap) specs allow a brand name of up to 32 characters and a headline of up to 34.",
+  "verticalVideoFile": {
+    "instagramReels": {
+      "aspectRatio": "9:16",
+      "recommendedWidthPx": 1440,
+      "recommendedHeightPx": 2560,
+      "minWidthPx": 250,
+      "minWidthPxFrom30Seconds": 500,
+      "containers": ["MP4", "MOV"],
+      "videoCodec": "H.264",
+      "audio": "Stereo AAC, 128 kbps or more",
+      "maxDurationMinutes": 15,
+      "maxFileSizeGb": 4,
+      "source": "https://www.facebook.com/business/ads-guide/update/video/instagram-reels"
+    },
+    "tiktokInFeed": {
+      "aspectRatio": "9:16",
+      "minWidthPx": 540,
+      "minHeightPx": 960,
+      "containers": ["MP4", "MOV"],
+      "maxDurationMinutes": 10,
+      "maxFileSizeMb": 500,
+      "source": "https://ads.tiktok.com/help/article/video-ads-specifications?lang=en"
+    },
+    "snapchatTopSnap": {
+      "aspectRatio": "9:16",
+      "widthPx": 1080,
+      "heightPx": 1920,
+      "containers": ["MP4", "MOV"],
+      "videoCodec": "H.264",
+      "source": "https://businesshelp.snapchat.com/s/article/top-snap-specs?language=en_US"
+    }
+  },
+  "verticalVideoFileNote": "Meta recommends 1440 x 2560 px for Instagram Reels ads; 1080 x 1920 px is well above its minimum width (250 px, or 500 px for ads of 30 seconds or longer). One 1080 x 1920 video is accepted by Reels and TikTok.",
   "voiceoverPacingWords": {
     "spot15s": { "minWords": 28, "maxWords": 42, "recommendedSeconds": 15 },
     "spot30s": { "minWords": 55, "maxWords": 80, "recommendedSeconds": 30 }
@@ -18,7 +51,17 @@
     "snapchatCampaignDailyMinUsd": 5,
     "tiktokAdGroupDailyMinUsd": 20
   },
-  "officialDailySpendMinimumsNote": "Snapchat: a daily budget can start at USD 5 (https://businesshelp.snapchat.com/s/article/cost?language=en_US). TikTok: an ad group budget must exceed USD 20 a day, and a campaign budget must exceed USD 50 (https://ads.tiktok.com/resources/help/article/budget).",
+  "officialDailySpendMinimumsNote": "Snapchat: a daily budget can start at USD 5 (https://businesshelp.snapchat.com/s/article/cost?language=en_US). TikTok: an ad group budget must exceed USD 20 a day (https://ads.tiktok.com/resources/help/article/about-daily-budgets); a campaign budget is optional (No Limit) but must exceed USD 50 if you set one (https://ads.tiktok.com/resources/help/article/budget-and-bidding-faq?lang=en).",
+  "recommendedDailySpendUsd": {
+    "snapchat": { "min": 20, "max": 50, "source": "https://forbusiness.snapchat.com/advertising/pricing" }
+  },
+  "adReviewTime": {
+    "snapchat": {
+      "mostAdsWithinHours": 8,
+      "note": "Snapchat says it reviews most ads within 8 hours and that some take longer, so submit the ad a day early.",
+      "source": "https://businesshelp.snapchat.com/s/article/ad-review?language=en_US"
+    }
+  },
   "gccStandardVatPct": {
     "SA": 15,
     "AE": 5,

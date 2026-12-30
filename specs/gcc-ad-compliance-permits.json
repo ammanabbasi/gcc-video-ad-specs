@@ -1,6 +1,6 @@
 {
-  "schemaVersion": "1.1.0",
-  "updated": "2026-12-13",
+  "schemaVersion": "3.2.0",
+  "updated": "2026-12-30",
   "source": "https://www.gulfadstudio.com/tools/gcc-ad-compliance-checker",
   "disclaimer": "Informational pre-flight checklist for creative preparation only; does not constitute legal advice or official regulatory approval. Always confirm current rules with the relevant national authority.",
   "countries": [
@@ -12,9 +12,13 @@
         "ecommerceDiscounts": "Ministry of Commerce (MoC) seasonal & promotional discount license",
         "paidCreators": "General Authority of Media Regulation (GAMR) Mawthooq license & #إعلان / #Ad disclosure",
         "clinicsHealth": "Ministry of Health (MOH) & Saudi Food and Drug Authority (SFDA) advertising approval",
-        "realEstate": "Real Estate General Authority (REGA) Fal brokerage license & ad permit number",
+        "realEstate": "Real Estate General Authority (REGA) Fal brokerage license & a REGA ad license for each property ad a broker runs, with that ad license's number shown in the ad (an advertiser already licensed to market a whole project follows that project license instead)",
         "nationalSymbols": "Never display the Saudi national flag, Shahada, or royal emblem in commercial sales promotions"
-      }
+      },
+      "sources": [
+        { "field": "paidCreators", "label": "Saudipedia: What Is the Mawthooq License?", "url": "https://saudipedia.com/en/what-is-the-mawthooq-license", "checked": "2026-12-29" },
+        { "field": "realEstate", "label": "REGA: Implementing Regulations of the Real Estate Brokerage Law (a license for each ad)", "url": "https://rega.gov.sa/en/rules-regulations-and-guidelines/regulations/implementing-regulations-of-real-estate-brokerage-law/", "checked": "2026-12-29" }
+      ]
     },
     {
       "code": "AE",
@@ -22,20 +26,32 @@
       "standardVatPct": 5,
       "authorities": {
         "ecommerceDiscounts": "Emirate-level Economic Department (e.g. Dubai DET) promotional permit",
-        "paidCreators": "UAE Media Council Advertiser Permit & clear #Ad / #إعلان sponsorship disclosure",
+        "paidCreators": "National Media Authority (formerly UAE Media Council) Advertiser Permit & clear #Ad / #إعلان sponsorship disclosure",
         "clinicsHealth": "DHA (Dubai), DoH (Abu Dhabi), or MOHAP medical & cosmetic advertising approval",
-        "realEstate": "Dubai Land Department (DLD) RERA Trakheesi permit & Madmoun QR code (or relevant emirate authority)"
-      }
+        "realEstate": "Dubai Land Department (DLD) RERA Trakheesi permit & Madmoun QR code, with the permit number and the QR code on the ad itself, videos included; Abu Dhabi: Madhmoun permit number on the ad (compulsory since July 2025), or the ADGM permit on Al Maryah and Al Reem islands (or relevant emirate authority)"
+      },
+      "sources": [
+        { "field": "paidCreators", "label": "UAE Legislation: Federal Decree-Law No. 11 of 2025 (the National Media Authority replaces the UAE Media Council; in force 1 January 2026)", "url": "https://uaelegislation.gov.ae/en/legislations/3943", "checked": "2026-12-17" },
+        { "field": "realEstate", "label": "Dubai Land Department: Real Estate Ad Permit (Trakheesi)", "url": "https://dubailand.gov.ae/en/eservices/real-estate-ad-permit/", "checked": "2026-12-29" },
+        { "field": "realEstate", "label": "Dubai Land Department: Real Estate Brokerage Practice Guide 2024 (the permit number on the ad)", "url": "https://dubailand.gov.ae/media/i31iv1n0/real_estate_brokerage_practice_guide_2024.pdf", "checked": "2026-12-29" },
+        { "field": "realEstate", "label": "Dubai Land Department: the Madmoun QR code on property ads", "url": "https://dubailand.gov.ae/en/news-media/dubai-land-department-provides-madmoun-service-to-verify-validity-of-real-estate-ads-via-qr-codes", "checked": "2026-12-29" },
+        { "field": "realEstate", "label": "Aletihad: Abu Dhabi's Madhmoun permit, compulsory since 7 July 2025", "url": "https://en.aletihad.ae/news/business/4588598/madhmoun-permit-system-comes-into-force--aims-to-promote-tra" },
+        { "field": "realEstate", "label": "Modon, Abu Dhabi: the Madhmoun permit number on every ad", "url": "https://www.modon.com/real-estate/blog/what-is-madhmoun-in-abu-dhabi-a-complete-real-estate-guide" },
+        { "field": "realEstate", "label": "ADGM: Real Estate Advertising Permit for Al Maryah and Al Reem islands", "url": "https://www.adgm.com/media/announcements/adgm-launches-real-estate-advertising-permit-service-in-collaboration-with-madhmoun" }
+      ]
     },
     {
       "code": "QA",
       "name": "Qatar",
       "standardVatPct": 0,
       "authorities": {
-        "ecommerceDiscounts": "Ministry of Commerce and Industry (MOCI) promotional & discount campaign license",
+        "ecommerceDiscounts": "Ministry of Commerce and Industry (MOCI) promotional & discount campaign license, before the offer is advertised (Ministerial Decision No. 311 of 2018 on sales at reduced prices)",
         "clinicsHealth": "Ministry of Public Health (MoPH) healthcare advertising guidelines",
         "realEstate": "Real Estate Regulatory Authority (Aqarat) licensing & clear offer disclosures"
-      }
+      },
+      "sources": [
+        { "field": "ecommerceDiscounts", "label": "Qatar Tribune, 22 April 2026: MoCI fines a delivery company QAR 10,000 for advertising discounts without approval", "url": "https://www.qatar-tribune.com/article/230327/latest-news/ministry-fines-delivery-company-qr10000-for-advertising-discounts-without-licence", "checked": "2026-12-17" }
+      ]
     },
     {
       "code": "KW",
@@ -43,8 +59,12 @@
       "standardVatPct": 0,
       "authorities": {
         "ecommerceDiscounts": "Ministry of Commerce and Industry (MOCI) commercial promotion permit",
+        "paidCreators": "Label paid posts clearly. A new media law (Decree-Law 102 of 2026) is due to take effect in April 2027 and brings in a licence for people who advertise or promote for others; those already working get six months after the detailed rules are issued to obtain it. Accounts a company uses only for its own business are generally exempt, but those rules are not out yet.",
         "clinicsHealth": "Ministry of Health (MoH) medical & cosmetic claim restrictions"
-      }
+      },
+      "sources": [
+        { "field": "paidCreators", "label": "Kuwait Times, 4 October 2026: what Kuwait's new media law will mean for influencers", "url": "https://kuwaittimes.com/article/50960/kuwait/other-news/what-kuwaits-new-media-law-will-mean-for-influencers/", "checked": "2026-12-29" }
+      ]
     },
     {
       "code": "BH",
@@ -63,8 +83,12 @@
       "standardVatPct": 5,
       "authorities": {
         "ecommerceDiscounts": "Ministry of Commerce, Industry and Investment Promotion (MOCIIP) & Consumer Protection Authority (CPA)",
+        "paidCreators": "Anyone who promotes for others needs a licence from the Ministry of Commerce, Industry and Investment Promotion (Decision 619/2022) and must state its number; check it before you hire them. A business promoting the goods or services it sells itself does not need this licence. Label paid posts clearly.",
         "clinicsHealth": "Ministry of Health (MoH) private health establishment advertising rules"
-      }
+      },
+      "sources": [
+        { "field": "paidCreators", "label": "Decision 619/2022, unofficial copy in Arabic", "url": "https://qanoon.om/p/2022/mociip20220619/", "checked": "2026-12-29" }
+      ]
     }
   ]
 }
