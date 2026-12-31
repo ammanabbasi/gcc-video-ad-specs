@@ -2,7 +2,7 @@
 
 Open-source JSON specifications and zero-dependency TypeScript helpers for vertical (`9:16`, `1080 × 1920`) paid-social video advertising across the six Gulf Cooperation Council (**GCC**) markets: **Saudi Arabia (`SA`), United Arab Emirates (`AE`), Qatar (`QA`), Kuwait (`KW`), Bahrain (`BH`), and Oman (`OM`)**.
 
-Maintained by **[Gulf Ad Studio](https://www.gulfadstudio.com)** — a pay-per-campaign bilingual Arabic & English video ad studio built for GCC businesses and agencies ([For Agencies](https://www.gulfadstudio.com/agencies) · [العربية](https://www.gulfadstudio.com/ar)).
+Maintained by **[Gulf Ad Studio](https://www.gulfadstudio.com)**, an online tool that turns product photos or a store link into a short video ad in Gulf Arabic or English. The first ad is free, then a video costs from 17 QAR, with no subscription ([For agencies](https://www.gulfadstudio.com/agencies) · [العربية](https://www.gulfadstudio.com/ar)).
 
 ---
 
